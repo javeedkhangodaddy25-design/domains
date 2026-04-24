@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Domains For Sale | DomainVault</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blue: #1a6ef5;
+    --blue-dark: #0f4fc2;
+    --blue-light: #e8f0fe;
+    --blue-mid: #4d8ef7;
+    --sky: #f0f6ff;
+    --white: #ffffff;
+    --text: #111827;
+    --muted: #6b7280;
+    --border: #e5e7eb;
+    --success: #10b981;
+    --gold: #f59e0b;
+    --shadow: 0 4px 24px rgba(26,110,245,0.10);
+    --shadow-lg: 0 8px 40px rgba(26,110,245,0.15);
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background: var(--white);
+    color: var(--text);
+    overflow-x: hidden;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    background: rgba(255,255,255,0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    z-index: 100;
+    padding: 0 24px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .nav-logo {
+    font-family: 'Syne', sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--blue);
+    letter-spacing: -0.5px;
+  }
+
+  .nav-logo span { color: var(--text); }
+
+  .nav-cta {
+    background: var(--blue);
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s;
+  }
+
+  .nav-cta:hover { background: var(--blue-dark); }
+
+  /* HERO */
+  .hero {
+    margin-top: 64px;
+    background: linear-gradient(135deg, #f0f6ff 0%, #e8f0fe 50%, #dbeafe 100%);
+    padding: 80px 24px 60px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -80px;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(26,110,245,0.12) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    padding: 6px 14px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--blue);
+    margin-bottom: 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    animation: fadeUp 0.6s ease forwards;
+  }
+
+  .dot {
+    width: 7px; height: 7px;
+    background: var(--success);
+    border-radius: 50%;
+    animation: blink 2s ease-in-out infinite;
+  }
+
+  .hero h1 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(36px, 7vw, 68px);
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -1.5px;
+    color: var(--text);
+    margin-bottom: 20px;
+    opacity: 0;
+    animation: fadeUp 0.7s ease forwards 0.2s;
+  }
+
+  .hero h1 span { color: var(--blue); }
+
+  .hero p {
+    font-size: clamp(15px, 2.5vw, 18px);
+    color: var(--muted);
+    max-width: 520px;
+    margin: 0 auto 36px;
+    line-height: 1.7;
+    font-weight: 400;
+    opacity: 0;
+    animation: fadeUp 0.7s ease forwards 0.4s;
+  }
+
+  .hero-btns {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+    opacity: 0;
+    animation: fadeUp 0.7s ease forwards 0.6s;
+  }
+
+  .btn-primary {
+    background: var(--blue);
+    color: white;
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s;
+    box-shadow: 0 4px 16px rgba(26,110,245,0.35);
+  }
+
+  .btn-primary:hover {
+    background: var(--blue-dark);
+    transform: translateY(-2px);
+  }
+
+  .btn-secondary {
+    background: white;
+    color: var(--blue);
+    padding: 14px 28px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    border: 2px solid var(--blue-light);
+    transition: all 0.2s;
+  }
+
+  .btn-secondary:hover {
+    border-color: var(--blue);
+    transform: translateY(-2px);
+  }
+
+  /* STATS */
+  .stats {
+    display: flex;
+    justify-content: center;
+    padding: 40px 24px;
+    border-bottom: 1px solid var(--border);
+    flex-wrap: wrap;
+  }
+
+  .stat {
+    text-align: center;
+    padding: 20px 40px;
+    border-right: 1px solid var(--border);
+    opacity: 0;
+    animation: fadeUp 0.6s ease forwards;
+  }
+
+  .stat:last-child { border-right: none; }
+  .stat:nth-child(1) { animation-delay: 0.1s; }
+  .stat:nth-child(2) { animation-delay: 0.2s; }
+  .stat:nth-child(3) { animation-delay: 0.3s; }
+
+  .stat-num {
+    font-family: 'Syne', sans-serif;
+    font-size: 36px;
+    font-weight: 800;
+    color: var(--blue);
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 4px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  /* DOMAINS SECTION */
+  .domains-section {
+    padding: 70px 24px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .section-label {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--blue);
+    margin-bottom: 10px;
+  }
+
+  .section-title {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: var(--text);
+    margin-bottom: 8px;
+  }
+
+  .section-sub {
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 40px;
+  }
+
+  /* SEARCH */
+  .search-wrap {
+    position: relative;
+    max-width: 400px;
+    margin-bottom: 24px;
+  }
+
+  .search-wrap input {
+    width: 100%;
+    padding: 12px 16px 12px 42px;
+    border: 1.5px solid var(--border);
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    outline: none;
+    transition: border-color 0.2s;
+    color: var(--text);
+  }
+
+  .search-wrap input:focus { border-color: var(--blue); }
+
+  .search-icon {
+    position: absolute;
+    left: 14px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 16px;
+    color: var(--muted);
+  }
+
+  /* FILTER TABS */
+  .filters {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 32px;
+  }
+
+  .filter-btn {
+    padding: 8px 18px;
+    border-radius: 100px;
+    border: 1.5px solid var(--border);
+    background: white;
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .filter-btn.active, .filter-btn:hover {
+    background: var(--blue);
+    color: white;
+    border-color: var(--blue);
+  }
+
+  /* DOMAIN CARDS GRID */
+  .domains-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+  }
+
+  .domain-card {
+    background: white;
+    border: 1.5px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    transition: all 0.25s;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .domain-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--blue), var(--blue-mid));
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+    transform-origin: left;
+  }
+
+  .domain-card:hover {
+    border-color: var(--blue-mid);
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-4px);
+  }
+
+  .domain-card:hover::before { transform: scaleX(1); }
+
+  .domain-card.premium {
+    border-color: var(--gold);
+    background: linear-gradient(135deg, #fffbeb, white);
+  }
+
+  .domain-card.premium::before {
+    background: linear-gradient(90deg, var(--gold), #fbbf24);
+  }
+
+  .premium-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: var(--gold);
+    color: white;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 3px 10px;
+    border-radius: 100px;
+    margin-bottom: 12px;
+  }
+
+  .domain-ext {
+    display: inline-block;
+    background: var(--blue-light);
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 700;
+    padding: 3px 10px;
+    border-radius: 100px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .domain-card.premium .domain-ext {
+    background: #fef3c7;
+    color: #92400e;
+  }
+
+  .domain-name {
+    font-family: 'Syne', sans-serif;
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--text);
+    margin-bottom: 8px;
+    letter-spacing: -0.5px;
+    word-break: break-all;
+  }
+
+  .domain-desc {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.6;
+    margin-bottom: 16px;
+  }
+
+  .domain-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+  }
+
+  .domain-value {
+    font-size: 11px;
+    color: var(--success);
+    font-weight: 600;
+    background: #f0fdf4;
+    padding: 3px 8px;
+    border-radius: 6px;
+  }
+
+  .buy-btn {
+    background: var(--blue);
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .buy-btn:hover { background: var(--blue-dark); }
+
+  .domain-card.premium .buy-btn {
+    background: var(--gold);
+  }
+
+  .domain-card.premium .buy-btn:hover {
+    background: #d97706;
+  }
+
+  .hidden { display: none !important; }
+
+  /* WHY SECTION */
+  .why-section {
+    background: var(--sky);
+    padding: 70px 24px;
+  }
+
+  .why-inner {
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    margin-top: 40px;
+  }
+
+  .why-card {
+    background: white;
+    border-radius: 16px;
+    padding: 28px 24px;
+    text-align: left;
+    border: 1px solid var(--border);
+    transition: box-shadow 0.2s;
+  }
+
+  .why-card:hover { box-shadow: var(--shadow); }
+
+  .why-icon {
+    width: 46px; height: 46px;
+    background: var(--blue-light);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    margin-bottom: 16px;
+  }
+
+  .why-card h3 {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 6px;
+  }
+
+  .why-card p {
+    font-size: 13px;
+    color: var(--muted);
+    line-height: 1.6;
+  }
+
+  /* CONTACT SECTION */
+  .contact-section {
+    padding: 70px 24px;
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .contact-card {
+    background: linear-gradient(135deg, var(--blue) 0%, var(--blue-dark) 100%);
+    border-radius: 24px;
+    padding: 50px 40px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .contact-card::before {
+    content: '';
+    position: absolute;
+    top: -60px; right: -60px;
+    width: 200px; height: 200px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+  }
+
+  .contact-card h2 {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(26px, 4vw, 36px);
+    font-weight: 800;
+    margin-bottom: 12px;
+    letter-spacing: -0.5px;
+  }
+
+  .contact-card p {
+    font-size: 15px;
+    opacity: 0.85;
+    margin-bottom: 36px;
+    line-height: 1.6;
+  }
+
+  .contact-btns {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .contact-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    padding: 14px 26px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: all 0.2s;
+  }
+
+  .contact-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+  }
+
+  .contact-btn.wa { color: #25d366; }
+  .contact-btn.em { color: var(--blue); }
+  .contact-btn-icon { font-size: 20px; }
+
+  /* FOOTER */
+  footer {
+    background: var(--text);
+    color: rgba(255,255,255,0.6);
+    text-align: center;
+    padding: 28px 24px;
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  footer strong { color: white; }
+
+  /* MODAL */
+  .modal-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.5);
+    z-index: 999;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+  }
+
+  .modal-overlay.open { display: flex; }
+
+  .modal {
+    background: white;
+    border-radius: 20px;
+    padding: 36px;
+    max-width: 440px;
+    width: 100%;
+    position: relative;
+    animation: fadeUp 0.3s ease;
+  }
+
+  .modal-close {
+    position: absolute;
+    top: 16px; right: 16px;
+    background: var(--border);
+    border: none;
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--muted);
+  }
+
+  .modal h3 {
+    font-family: 'Syne', sans-serif;
+    font-size: 18px;
+    font-weight: 800;
+    margin-bottom: 4px;
+    color: var(--muted);
+  }
+
+  .modal-domain {
+    color: var(--blue);
+    font-size: 28px;
+    font-weight: 800;
+    font-family: 'Syne', sans-serif;
+    margin-bottom: 8px;
+    word-break: break-all;
+  }
+
+  .modal-desc {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 20px;
+    line-height: 1.6;
+    padding: 12px;
+    background: var(--sky);
+    border-radius: 10px;
+  }
+
+  .modal-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .modal-btn {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 20px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    transition: all 0.2s;
+  }
+
+  .modal-btn.whatsapp { background: #25d366; color: white; }
+  .modal-btn.email { background: var(--blue-light); color: var(--blue); }
+  .modal-btn:hover { transform: translateY(-2px); }
+
+  /* ANIMATIONS */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes blink {
+    0%, 100% { opacity: 1; }
+    50%       { opacity: 0.3; }
+  }
+
+  @media (max-width: 600px) {
+    .stat { padding: 16px 20px; }
+    .contact-card { padding: 36px 20px; }
+    .modal { padding: 28px 20px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Domain<span>Vault</span></div>
+  <a href="#contact" class="nav-cta">Buy a Domain</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-badge">
+    <div class="dot"></div>
+    21 Premium Domains Available
+  </div>
+  <h1>Find Your Perfect<br><span>Domain Name</span></h1>
+  <p>Browse our exclusive collection of premium, brandable domain names. Secure your online identity today!</p>
+  <div class="hero-btns">
+    <a href="#domains" class="btn-primary">Browse All Domains →</a>
+    <a href="#contact" class="btn-secondary">💬 Contact Us</a>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats">
+  <div class="stat">
+    <div class="stat-num">21</div>
+    <div class="stat-label">Domains Listed</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">$1,425</div>
+    <div class="stat-label">Top Domain Value</div>
+  </div>
+  <div class="stat">
+    <div class="stat-num">100%</div>
+    <div class="stat-label">GoDaddy Verified</div>
+  </div>
+</div>
+
+<!-- DOMAINS -->
+<section class="domains-section" id="domains">
+  <div class="section-label">Available Now</div>
+  <div class="section-title">All Domains For Sale</div>
+  <div class="section-sub">Click any domain to make an offer · All transfers via GoDaddy</div>
+
+  <div class="search-wrap">
+    <span class="search-icon">🔍</span>
+    <input type="text" id="searchInput" placeholder="Search domains..." oninput="searchDomains(this.value)">
+  </div>
+
+  <div class="filters">
+    <button class="filter-btn active" onclick="filterDomains('all', this)">All (21)</button>
+    <button class="filter-btn" onclick="filterDomains('.com', this)">.com</button>
+    <button class="filter-btn" onclick="filterDomains('.in', this)">.in</button>
+    <button class="filter-btn" onclick="filterDomains('other', this)">Other</button>
+    <button class="filter-btn" onclick="filterDomains('premium', this)">⭐ Premium</button>
+  </div>
+
+  <div class="domains-grid" id="domainsGrid">
+
+    <!-- PREMIUM -->
+    <div class="domain-card premium" data-ext=".com" data-premium="true"
+      onclick="openModal('instafrex.com', 'Est. Value: $1,425', 'High-value domain perfect for forex trading platforms, financial apps, or investment services.')">
+      <div class="premium-badge">⭐ Premium · Est. $1,425</div>
+      <div class="domain-ext">.COM</div>
+      <div class="domain-name">instafrex.com</div>
+      <div class="domain-desc">High-value brandable domain. Perfect for forex trading, financial apps, or investment platforms.</div>
+      <div class="domain-footer">
+        <div class="domain-value">Est. $1,425</div>
+        <a class="buy-btn">Make Offer →</a>
+      </div>
+    </div>
+
+    <div class="domain-card premium" data-ext=".com" data-premium="true"
+      onclick="openModal('selvom.com', 'Est. Value: $1,405', 'Premium short brandable domain. Great for ecommerce, SaaS, or any modern tech startup.')">
+      <div class="premium-badge">⭐ Premium · Est. $1,405</div>
+      <div class="domain-ext">.COM</div>
+      <div class="domain-name">selvom.com</div>
+      <div class="domain-desc">Premium short brandable .com domain. Great for ecommerce, SaaS, or any modern tech startup.</div>
+      <div class="domain-footer">
+        <div class="domain-value">Est. $1,405</div>
+        <a class="buy-btn">Make Offer →</a>
+      </div>
+    </div>
+
+    <div class="domain-card premium" data-ext=".com" data-premium="true"
+      onclick="openModal('shannix.com', 'Est. Value: $137', 'Catchy brandable domain. Ideal for tech companies, apps, or creative agencies.')">
+      <div class="premium-badge">⭐ Premium · Est. $137</div>
+      <div class="domain-ext">.COM</div>
+      <div class="domain-name">shannix.com</div>
+      <div class="domain-desc">Catchy brandable domain. Ideal for tech companies, apps, or creative agencies.</div>
+      <div class="domain-footer">
+        <div class="domain-value">Est. $137</div>
+        <a class="buy-btn">Make Offer →</a>
+      </div>
+    </div>
+
+    <div class="domain-card premium" data-ext=".com" data-premium="true"
+      onclick="openModal('nodalt.com', 'Est. Value: $111', 'Short and unique domain perfect for tech startups, developer tools, or SaaS products.')">
+      <div class="premium-badge">⭐ Premium · Est. $111</div>
+      <div class="domain-ext">.COM</div>
+      <div class="domain-name">nodalt.com</div>
+      <div class="domain-desc">Short unique domain perfect for tech startups, developer tools, or SaaS products.</div>
+      <div class="domain-footer">
+        <div class="domain-value">Est. $111</div>
+        <a class="buy-btn">Make Offer →</a>
+      </div>
+    </div>
+
+    <div class="domain-card premium" data-ext=".com" data-premium="true"
+      onclick="openModal('pewterhaus.com', 'Est. Value: $109', 'Unique premium domain. Great for home decor, interior design, or lifestyle brands.')">
+      <div class="premium-badge">⭐ Premium · Est. $109</div>
+      <div class="domain-ext">.COM</div>
+      <div class="domain-name">pewterhaus.com</div>
+      <div class="domain-desc">Unique premium domain. Great for home decor, interior design, or lifestyle brands.</div>
+      <div class="domain-footer">
+        <div class="domain-value">Est. $109</div>
+        <a class="buy-btn">Make Offer →</a>
+      </div>
+    </div>
+
+    <div class="domain-card premium" data-ext=".com" data-premium="true"
+      onclick="openModal('vorytech.com', 'Est. Value: $103', 'Brandable tech domain. Perfect for IT companies, software firms, or tech startups.')">
+      <div class="premium-badge">⭐ Premium · Est. $103</div>
+      <div class="domain-ext">.COM</div>
+      <div class="domain-name">vorytech.com</div>
+      <div class="domain-desc">Brandable tech domain. Perfect for IT companies, software firms, or tech startups.</div>
+      <div class="domain-footer">
+        <div class="domain-value">Est. $103</div>
+        <a class="buy-btn">Make Offer →</a>
+      </div>
+    </div>
+
+    <!-- REGULAR .COM -->
+    <div class="domain-card" data-ext=".com"
+      onclick="openModal('beigeaura.com', 'Make Offer', 'Elegant lifestyle brand domain. Perfect for beauty, fashion, wellness, or home decor brands.')">
+      <div class="domain-ext">.COM</div>
+      <div class="domain-name">beigeaura.com</div>
+      <div class="domain-desc">Elegant lifestyle brand domain. Perfect for beauty, fashion, wellness, or home decor.</div>
+      <div class="domain-footer">
+        <div class="domain-value">Make Offer</div>
+        <a class="buy-btn">Inquire →</a>
+      </div>
+    </div>
+
+    <div class="domain-card" data-ext=".com"
+      onclick="openModal('cryptoblanza.com', 'Make Offer', 'Crypto/blockchain domain. Great for crypto exchanges, DeFi platforms, or NFT marketplaces.')">
+      <div class="domain-ext">.COM</div>
+      <div class="domain-name">cryptoblanza.com</div>
+      <div class="domain-desc">Crypto/blockchain domain. Great for DeFi platforms, crypto exchanges, or NFT marketplaces.</div>
+      <div class="domain-footer">
+        <div class="domain-value">Make Offer</div>
+        <a class="buy-btn">Inquire →</a>
+      </div>
+    </div>
+
+    <div class="domain-card" data-ext=".com"
+      onclick="openModal('cryptodeepx.com', 'Make Offer', 'Strong crypto domain. Ideal for cryptocurrency analysis, trading tools, or blockchain platforms.')">
+      <div class="domain-ext">.COM</div>
+      <div class="domain-name">cryptodeepx.com</div>
+      <div class="domain-desc">Strong crypto domain. Ideal for cryptocurrency analysis, trading tools, or blockchain platforms.</div>
+      <div class="domain-footer">
+        <div class="domain-value">Make Offer</div>
+        <a class="buy-btn">Inquire →</a>
+      </div>
+    </div>
+
+    <div class="domain-card" data-ext=".com"
+      onclick="openModal('cryptosuperio.com', 'Make Offer', 'Premium crypto brand domain. Perfect for crypto investment platforms or digital asset management.')">
+      <div class="domain-ext">.COM</div>
+      <div class="domain-name">cryptosuperio.com</div>
+      <div class="domain-desc">Premium crypto brand domain. Perfect for crypto investment or digital asset management.</div>
+      <div class="domain-footer">
+        <div class="domain-value">Make Offer</div>
+        <a class="buy-btn">Inquire →</a>
+      </div>
+    </div>
+
+    <div class="domain-card" data-ext=".com"
+      onclick="openModal('fatarastyle.com', 'Make Offer', 'Fashion/style domain. Great for clothing brands, fashion blogs, or style influencers.')">
+      <div class="domain-ext">.COM</div>
+      <div class="domain-name">fatarastyle.com</div>
+      <div class="domain-desc">Fashion/style domain. Great for clothing brands, fashion blogs, or style influencers.</div>
+      <div class="domain-footer">
+        <div class="domain-value">Make Offer</div>
+        <a class="buy-btn">Inquire →</a>
+      </div>
+    </div>
+
+    <div class="domain-card" data-ext=".com"
+      onclick="openModal('flontio.com', 'Make Offer', 'Short brandable domain. Versatile for fintech, SaaS, ecommerce, or any modern startup.')">
+      <div class="domain-ext">.COM</div>
+      <div class="domain-name">flontio.com</div>
+      <div class="domain-desc">Short brandable domain. Versatile for fintech, SaaS, ecommerce, or any modern startup.</div>
+      <div class="domain-footer">
+        <div class="domain-value">Make Offer</div>
+        <a class="buy-btn">Inquire →</a>
+      </div>
+    </div>
+
+    <div class="domain-card" data-ext=".com"
+      onclick="openModal('neostunner.com', 'Make Offer', 'Bold creative domain. Perfect for entertainment, media, events, or creative agencies.')">
+      <div class="domain-ext">.COM</div>
+      <div class="domain-name">neostunner.com</div>
+      <div class="domain-desc">Bold creative domain. Perfect for entertainment, media, events, or creative agencies.</div>
+      <div class="domain-footer">
+        <div class="domain-value">Make Offer</div>
+        <a class="buy-btn">Inquire →</a>
+      </div>
+    </div>
+
+    <div class="domain-card" data-ext=".com"
+      onclick="openModal('thecryptodeep.com', 'Make Offer', 'Crypto research domain. Ideal for blockchain analysis, crypto news, or DeFi education platforms.')">
+      <div class="domain-ext">.COM</div>
+      <div class="domain-name">thecryptodeep.com</div>
+      <div class="domain-desc">Crypto research domain. Ideal for blockchain analysis, crypto news, or DeFi education.</div>
+      <div class="domain-footer">
+        <div class="domain-value">Make Offer</div>
+        <a class="buy-btn">Inquire →</a>
+      </div>
+    </div>
+
+    <div class="domain-card" data-ext=".com"
+      onclick="openModal('wallsunsanitary.com', 'Make Offer', 'Business domain for sanitary products, plumbing supplies, or construction material companies.')">
+      <div class="domain-ext">.COM</div>
+      <div class="domain-name">wallsunsanitary.com</div>
+      <div class="domain-desc">Business domain for sanitary products, plumbing supplies, or construction companies.</div>
+      <div class="domain-footer">
+        <div class="domain-value">Make Offer</div>
+        <a class="buy-btn">Inquire →</a>
+      </div>
+    </div>
+
+    <!-- loot99 BUNDLE -->
+    <div class="domain-card" data-ext=".in"
+      onclick="openModal('loot99.in', 'Make Offer', 'Indian ecommerce domain. Great for deals, discount shopping, or coupon platforms in India.')">
+      <div class="domain-ext">.IN</div>
+      <div class="domain-name">loot99.in</div>
+      <div class="domain-desc">Indian ecommerce domain. Great for deals, discount shopping, or coupon platforms.</div>
+      <div class="domain-footer">
+        <div class="domain-value">Make Offer</div>
+        <a class="buy-btn">Inquire →</a>
+      </div>
+    </div>
+
+    <div class="domain-card" data-ext="other"
+      onclick="openModal('loot99.info', 'Make Offer', 'Info domain for deals and discount platform. Bundle available with other loot99 domains.')">
+      <div class="domain-ext">.INFO</div>
+      <div class="domain-name">loot99.info</div>
+      <div class="domain-desc">Info deals domain. Bundle available with other loot99 extensions for full brand ownership.</div>
+      <div class="domain-footer">
+        <div class="domain-value">Bundle Deal</div>
+        <a class="buy-btn">Inquire →</a>
+      </div>
+    </div>
+
+    <div class="domain-card" data-ext="other"
+      onclick="openModal('loot99.online', 'Make Offer', 'Online deals domain. Bundle available with other loot99 domains for complete brand protection.')">
+      <div class="domain-ext">.ONLINE</div>
+      <div class="domain-name">loot99.online</div>
+      <div class="domain-desc">Online deals domain. Get the full loot99 bundle for complete brand ownership.</div>
+      <div class="domain-footer">
+        <div class="domain-value">Bundle Deal</div>
+        <a class="buy-btn">Inquire →</a>
+      </div>
+    </div>
+
+    <div class="domain-card" data-ext="other"
+      onclick="openModal('loot99.shop', 'Make Offer', 'Shopping domain for deals platform. Bundle all loot99 extensions for maximum brand value.')">
+      <div class="domain-ext">.SHOP</div>
+      <div class="domain-name">loot99.shop</div>
+      <div class="domain-desc">Shopping deals domain. Bundle all loot99 extensions for maximum brand value.</div>
+      <div class="domain-footer">
+        <div class="domain-value">Bundle Deal</div>
+        <a class="buy-btn">Inquire →</a>
+      </div>
+    </div>
+
+    <div class="domain-card" data-ext="other"
+      onclick="openModal('loot99.store', 'Make Offer', 'Store domain for deals platform. Buy all loot99 domains together for best price.')">
+      <div class="domain-ext">.STORE</div>
+      <div class="domain-name">loot99.store</div>
+      <div class="domain-desc">Store deals domain. Buy all loot99 domains together at a bundle price!</div>
+      <div class="domain-footer">
+        <div class="domain-value">Bundle Deal</div>
+        <a class="buy-btn">Inquire →</a>
+      </div>
+    </div>
+
+    <div class="domain-card" data-ext=".in"
+      onclick="openModal('wallsunsanitary.in', 'Make Offer', 'Indian market domain for sanitary and plumbing business. Perfect for local or national market.')">
+      <div class="domain-ext">.IN</div>
+      <div class="domain-name">wallsunsanitary.in</div>
+      <div class="domain-desc">Indian market sanitary domain. Perfect for local or national plumbing business.</div>
+      <div class="domain-footer">
+        <div class="domain-value">Make Offer</div>
+        <a class="buy-btn">Inquire →</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="why-section">
+  <div class="why-inner">
+    <div class="section-label">Why Choose Us</div>
+    <div class="section-title">Simple. Safe. Fast.</div>
+    <div class="section-sub">All domains registered on GoDaddy — the world's most trusted registrar</div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">🔒</div>
+        <h3>GoDaddy Verified</h3>
+        <p>All domains are registered and verified on GoDaddy. Safe and secure transfer guaranteed.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">⚡</div>
+        <h3>Fast Transfer</h3>
+        <p>Domain transfer completed within 24–48 hours after payment through GoDaddy.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">💬</div>
+        <h3>Direct Owner</h3>
+        <p>You talk directly with the domain owner — no middlemen, no hidden fees.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">🤝</div>
+        <h3>Bundle Deals</h3>
+        <p>Buy multiple domains together and get special bundle pricing. Ask us!</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="contact-card">
+    <h2>Interested in a Domain?</h2>
+    <p>Contact directly on WhatsApp or Email. We respond fast and make the transfer simple for you.</p>
+    <div class="contact-btns">
+      <a href="https://wa.me/917676580185" target="_blank" class="contact-btn wa">
+        <span class="contact-btn-icon">💬</span> WhatsApp Us
+      </a>
+      <a href="mailto:javeedkhangodaddy25@gmail.com" class="contact-btn em">
+        <span class="contact-btn-icon">✉️</span> Send Email
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p><strong>DomainVault</strong> · 21 Premium Domains For Sale</p>
+  <p>📱 +91 76765 80185 &nbsp;|&nbsp; ✉️ javeedkhangodaddy25@gmail.com</p>
+  <p style="margin-top:8px;font-size:12px;">All domains hosted on GoDaddy · Secure Transfer Guaranteed · © 2026</p>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModalDirect()">✕</button>
+    <h3>Interested in</h3>
+    <div class="modal-domain" id="modalDomain">Domain.com</div>
+    <div class="modal-desc" id="modalDesc">Description here</div>
+    <div class="modal-actions">
+      <a id="modalWA" href="#" target="_blank" class="modal-btn whatsapp">
+        <span>💬</span> Message on WhatsApp
+      </a>
+      <a id="modalEmail" href="#" class="modal-btn email">
+        <span>✉️</span> Send Email Inquiry
+      </a>
+    </div>
+  </div>
+</div>
+
+<script>
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const target = document.querySelector(a.getAttribute('href'));
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  // Filter
+  function filterDomains(filter, btn) {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('searchInput').value = '';
+    document.querySelectorAll('.domain-card').forEach(card => {
+      const ext = card.getAttribute('data-ext') || '';
+      const isPremium = card.getAttribute('data-premium') === 'true';
+      if (filter === 'all') card.classList.remove('hidden');
+      else if (filter === 'premium') card.classList.toggle('hidden', !isPremium);
+      else if (filter === 'other') card.classList.toggle('hidden', ext === '.com' || ext === '.in');
+      else card.classList.toggle('hidden', ext !== filter);
+    });
+  }
+
+  // Search
+  function searchDomains(val) {
+    const q = val.toLowerCase();
+    document.querySelectorAll('.domain-card').forEach(card => {
+      const name = card.querySelector('.domain-name').textContent.toLowerCase();
+      card.classList.toggle('hidden', !name.includes(q));
+    });
+  }
+
+  // Modal
+  function openModal(domain, price, desc) {
+    document.getElementById('modalDomain').textContent = domain;
+    document.getElementById('modalDesc').textContent = desc;
+    const msg = `Hi, I'm interested in buying the domain: ${domain}. Please share the price and details.`;
+    document.getElementById('modalWA').href = `https://wa.me/917676580185?text=${encodeURIComponent(msg)}`;
+    document.getElementById('modalEmail').href = `mailto:javeedkhangodaddy25@gmail.com?subject=Domain Inquiry: ${domain}&body=${encodeURIComponent(msg)}`;
+    document.getElementById('modalOverlay').classList.add('open');
+  }
+
+  function closeModal(e) {
+    if (e.target === document.getElementById('modalOverlay'))
+      document.getElementById('modalOverlay').classList.remove('open');
+  }
+
+  function closeModalDirect() {
+    document.getElementById('modalOverlay').classList.remove('open');
+  }
+
+  // Scroll animations
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08 });
+
+  document.querySelectorAll('.domain-card, .why-card').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(20px)';
+    el.style.transition = 'opacity 0.5s ease, transform 0.5s ease, box-shadow 0.25s, border-color 0.25s';
+    observer.observe(el);
+  });
+</script>
+</body>
+</html>
